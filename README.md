@@ -269,3 +269,7 @@ certifications/
 | Treasure Hunt (participant) | Apr 2025 | [PDF](hackathons-and-events/treasure-hunt-2025.pdf) | — |
 | SPOURAL Poetry Writing (participant) | 2025-26 | [PDF](hackathons-and-events/spoural-poetry.pdf) | — |
 | SPOURAL Quiz (participant) | 2025-26 | [PDF](hackathons-and-events/spoural-quiz.pdf) | — |
+
+## Adding certificates
+
+See [AUTOMATION.md](AUTOMATION.md).
