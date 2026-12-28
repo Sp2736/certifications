@@ -1,0 +1,4 @@
+#!/bin/sh
+PY=""; for c in "$(git config certs.python)" python3 python py; do "$c" -c "import pypdf" >/dev/null 2>&1 && PY="$c" && break; done
+[ -n "$PY" ] || { echo "certs: install Python, then run: pip install pypdf"; exit 1; }
+"$PY" scripts/certs.py message "$1"
